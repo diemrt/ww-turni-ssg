@@ -1,21 +1,46 @@
 {
-  "title": "Turni di Novembre 2026",
-  "month": "2026-11",
+  "title": "Turni di Dicembre 2026",
+  "month": "2026-12",
   "shifts": [
     {
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "team": [
         {
           "name": "Diego",
           "role": "guitar"
         },
         {
-          "name": "Daniele",
+          "name": "Beppe",
+          "role": "bass"
+        },
+        {
+          "name": "Alberto",
           "role": "drums"
         },
         {
           "name": "Manuela",
           "role": "vocals"
+        },
+        {
+          "name": "Samuele",
+          "role": "keyboard"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "team": [
+        {
+          "name": "Diego",
+          "role": "guitar"
+        },
+        {
+          "name": "Beppe",
+          "role": "bass"
+        },
+        {
+          "name": "Daniele",
+          "role": "drums"
         },
         {
           "name": "Natalia",
@@ -32,35 +57,10 @@
       ]
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-08",
       "team": [
         {
-          "name": "Diego",
-          "role": "guitar"
-        },
-        {
-          "name": "Daniele",
-          "role": "drums"
-        },
-        {
-          "name": "Manuela",
-          "role": "vocals"
-        },
-        {
-          "name": "David",
-          "role": "vocals"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "team": [
-        {
-          "name": "Diego",
-          "role": "guitar"
-        },
-        {
-          "name": "Daniele",
+          "name": "Beppe",
           "role": "bass"
         },
         {
@@ -82,15 +82,19 @@
       ]
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-13",
       "team": [
         {
-          "name": "Diego",
-          "role": "guitar"
+          "name": "Daniele",
+          "role": "bass"
         },
         {
           "name": "Alberto",
           "role": "drums"
+        },
+        {
+          "name": "Manuela",
+          "role": "vocals"
         },
         {
           "name": "Natalia",
@@ -107,7 +111,86 @@
       ]
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
+      "team": [
+        {
+          "name": "Beppe",
+          "role": "bass"
+        },
+        {
+          "name": "Daniele",
+          "role": "drums"
+        },
+        {
+          "name": "Manuela",
+          "role": "vocals"
+        },
+        {
+          "name": "David",
+          "role": "vocals"
+        },
+        {
+          "name": "Samuele",
+          "role": "keyboard"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "team": [
+        {
+          "name": "Diego",
+          "role": "guitar"
+        },
+        {
+          "name": "Daniele",
+          "role": "bass"
+        },
+        {
+          "name": "Alberto",
+          "role": "drums"
+        },
+        {
+          "name": "Manuela",
+          "role": "vocals"
+        },
+        {
+          "name": "Natalia",
+          "role": "vocals"
+        },
+        {
+          "name": "David",
+          "role": "vocals"
+        },
+        {
+          "name": "Samuele",
+          "role": "keyboard"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "team": [
+        {
+          "name": "Diego",
+          "role": "guitar"
+        },
+        {
+          "name": "Beppe",
+          "role": "bass"
+        },
+        {
+          "name": "Daniele",
+          "role": "drums"
+        },
+        {
+          "name": "Natalia",
+          "role": "vocals"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
       "team": [
         {
           "name": "Diego",
@@ -136,78 +219,7 @@
       ]
     },
     {
-      "date": "2026-11-17",
-      "team": [
-        {
-          "name": "Diego",
-          "role": "guitar"
-        },
-        {
-          "name": "Alberto",
-          "role": "drums"
-        },
-        {
-          "name": "Manuela",
-          "role": "vocals"
-        },
-        {
-          "name": "David",
-          "role": "vocals"
-        },
-        {
-          "name": "Samuele",
-          "role": "keyboard"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "team": [
-        {
-          "name": "Diego",
-          "role": "guitar"
-        },
-        {
-          "name": "Daniele",
-          "role": "drums"
-        },
-        {
-          "name": "Manuela",
-          "role": "vocals"
-        },
-        {
-          "name": "Natalia",
-          "role": "vocals"
-        },
-        {
-          "name": "David",
-          "role": "vocals"
-        },
-        {
-          "name": "Samuele",
-          "role": "keyboard"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "team": [
-        {
-          "name": "Diego",
-          "role": "guitar"
-        },
-        {
-          "name": "Alberto",
-          "role": "drums"
-        },
-        {
-          "name": "Samuele",
-          "role": "keyboard"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
+      "date": "2026-12-29",
       "team": [
         {
           "name": "Diego",
@@ -220,10 +232,6 @@
         {
           "name": "Alberto",
           "role": "drums"
-        },
-        {
-          "name": "Manuela",
-          "role": "vocals"
         },
         {
           "name": "Natalia",
@@ -237,30 +245,31 @@
     }
   ],
   "absences": {
-    "2026-11-01": [
-      "Alberto"
+    "2026-12-08": [
+      "Diego",
+      "Manuela"
     ],
-    "2026-11-03": [
+    "2026-12-13": [
+      "Diego"
+    ],
+    "2026-12-15": [
       "Alberto",
-      "Samuele"
-    ],
-    "2026-11-15": [
-      "Alberto"
-    ],
-    "2026-11-17": [
       "Natalia"
     ],
-    "2026-11-24": [
-      "Natalia",
+    "2026-12-22": [
+      "Alberto",
       "Manuela"
     ],
-    "2026-11-08": [
+    "2026-12-29": [
       "Manuela"
     ],
-    "2026-11-10": [
+    "2026-12-06": [
       "Manuela"
     ],
-    "2026-11-22": [
+    "2026-12-01": [
+      "Natalia"
+    ],
+    "2026-12-27": [
       "Alberto"
     ]
   }
